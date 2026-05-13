@@ -31,6 +31,7 @@ See `figures/privacy_tradeoff.png` for the full trade-off visualization.
 
 ## Repository Structure
 
+```
 .
 ├── notebook/             Jupyter notebook with the full pipeline
 ├── figures/              Generated figures (anonymization demo, trade-off plot)
@@ -39,6 +40,7 @@ See `figures/privacy_tradeoff.png` for the full trade-off visualization.
 ├── requirements.txt      Python dependencies
 ├── LICENSE               MIT License
 └── README.md             This file
+```
 
 
 ## Reproducing the Results
