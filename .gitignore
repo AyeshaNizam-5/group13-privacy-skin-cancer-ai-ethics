@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific (Group13 privacy)
+anonymized_images/
+data/
+*.zip

@@ -1,0 +1,12 @@
+# Core dependencies for the differentially-private skin cancer pipeline.
+# Tested with Python 3.12 on Kaggle (Tesla T4 GPU).
+
+torch>=2.0
+torchvision>=0.15
+opacus==1.6.0
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0
+tqdm>=4.65
