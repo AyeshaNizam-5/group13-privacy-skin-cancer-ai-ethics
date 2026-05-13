@@ -59,9 +59,9 @@ See `requirements.txt`. Core libraries: PyTorch ≥ 2.0, Opacus 1.6.0
 ## AI Use Disclosure
 
 Per course policy: code in this notebook was developed with assistance from 
-an AI tool (Anthropic Claude) for boilerplate, debugging, and structural 
-suggestions. All design decisions — choice of privacy techniques, 
-hyperparameter selection, ethical framing, and analysis — are the author's 
+an AI tool (Anthropic Claude) for debugging, and structural 
+suggestions. All design decisions, choice of privacy techniques, 
+hyperparameter selection, ethical framing, and analysis, are the author's 
 own. The accompanying individual report discusses each design choice with 
 literature support.
 
@@ -74,4 +74,3 @@ MIT License — see `LICENSE`.
 Tschandl, P., Rosendahl, C., & Kittler, H. (2018). *The HAM10000 dataset: a 
 large collection of multi-source dermatoscopic images of common pigmented 
 skin lesions.* Scientific Data, 5, 180161.
-EOF
